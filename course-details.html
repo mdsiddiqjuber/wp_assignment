@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Details — EduNest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Edu<span>Nest</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="course-details.html" class="active">Details</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="register.html" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══ COURSE DETAIL HERO ══ -->
+  <div class="detail-hero">
+    <div class="detail-hero-inner">
+
+      <!-- Left: Course Info -->
+      <div>
+        <nav class="breadcrumb">
+          <a href="courses.html">Courses</a>
+          <span>›</span>
+          <span>Web Development</span>
+          <span>›</span>
+          <span>React &amp; Next.js</span>
+        </nav>
+
+        <h1 class="detail-title">Complete React &amp; Next.js Developer Bootcamp</h1>
+        <p class="detail-desc">
+          Go from absolute beginner to building production-ready full-stack applications with React 18, Next.js 14, TypeScript, and modern tooling. This is the only React course you'll ever need.
+        </p>
+
+        <div class="detail-meta-row">
+          <div class="detail-meta-item">
+            <span class="icon">★</span>
+            <strong style="color:var(--gold)">4.9</strong>
+            <span style="color:var(--gold);font-size:0.8rem;">★★★★★</span>
+            <span>(8,420 ratings)</span>
+          </div>
+          <div class="detail-meta-item">
+            <span class="icon">👥</span>
+            <span>52,300 students</span>
+          </div>
+          <div class="detail-meta-item">
+            <span class="icon">📅</span>
+            <span>Last updated: November 2025</span>
+          </div>
+          <div class="detail-meta-item">
+            <span class="icon">🌐</span>
+            <span>English · Hindi subtitles</span>
+          </div>
+        </div>
+
+        <div class="detail-meta-row">
+          <div class="detail-meta-item">
+            <span class="icon">⏱</span>
+            <span>42 hours on-demand video</span>
+          </div>
+          <div class="detail-meta-item">
+            <span class="icon">📁</span>
+            <span>160 downloadable resources</span>
+          </div>
+          <div class="detail-meta-item">
+            <span class="icon">📜</span>
+            <span>Certificate of completion</span>
+          </div>
+        </div>
+
+        <div class="instructor-mini">
+          <div class="instructor-avatar">👤</div>
+          <div>
+            <div class="instructor-mini-name">Sarah Mitchell</div>
+            <div class="instructor-mini-role">Senior Frontend Engineer, Ex-Google</div>
+          </div>
+        </div>
+
+        <div style="display:flex;gap:0.75rem;margin-top:1.5rem;flex-wrap:wrap;">
+          <span style="background:var(--gold-dim);border:1px solid rgba(232,180,74,0.25);border-radius:50px;padding:0.3rem 0.8rem;font-size:0.75rem;color:var(--gold);">React 18</span>
+          <span style="background:var(--gold-dim);border:1px solid rgba(232,180,74,0.25);border-radius:50px;padding:0.3rem 0.8rem;font-size:0.75rem;color:var(--gold);">Next.js 14</span>
+          <span style="background:var(--gold-dim);border:1px solid rgba(232,180,74,0.25);border-radius:50px;padding:0.3rem 0.8rem;font-size:0.75rem;color:var(--gold);">TypeScript</span>
+          <span style="background:var(--gold-dim);border:1px solid rgba(232,180,74,0.25);border-radius:50px;padding:0.3rem 0.8rem;font-size:0.75rem;color:var(--gold);">Tailwind CSS</span>
+          <span style="background:var(--gold-dim);border:1px solid rgba(232,180,74,0.25);border-radius:50px;padding:0.3rem 0.8rem;font-size:0.75rem;color:var(--gold);">Prisma + PostgreSQL</span>
+        </div>
+      </div>
+
+      <!-- Right: Enroll Card -->
+      <div>
+        <div class="enroll-card">
+          <div class="enroll-thumb">
+            <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+              <rect width="400" height="225" fill="#111827"/>
+              <circle cx="200" cy="112" r="80" fill="#4f8ef7" opacity="0.1"/>
+              <rect x="40" y="50" width="320" height="125" rx="10" fill="#161d2e" stroke="#1e2a42" stroke-width="1"/>
+              <rect x="60" y="68" width="80" height="8" rx="4" fill="#4f8ef7" opacity="0.5"/>
+              <rect x="60" y="84" width="160" height="8" rx="4" fill="#7a8299" opacity="0.4"/>
+              <rect x="60" y="105" width="280" height="40" rx="6" fill="#1e2a42"/>
+              <rect x="60" y="105" width="200" height="40" rx="6" fill="#4f8ef7" opacity="0.2"/>
+              <text x="155" y="130" text-anchor="middle" fill="#4f8ef7" font-size="14" opacity="0.7">▶ Preview Course</text>
+            </svg>
+            <div class="play-btn">▶</div>
+          </div>
+          <div class="enroll-body">
+            <div class="enroll-price">₹1,999 <span style="font-size:1rem;font-weight:400;color:var(--text-muted);text-decoration:line-through;">₹8,999</span> <span style="font-size:0.85rem;color:var(--success);font-family:var(--font-body);">78% off</span></div>
+
+            <button class="btn btn-primary btn-full btn-lg" onclick="enrollNow(this)" style="margin-bottom:0.75rem;">
+              Enroll Now
+            </button>
+            <button class="btn btn-secondary btn-full" style="margin-bottom:1rem;">
+              Try for Free
+            </button>
+
+            <div style="font-size:0.75rem;color:var(--text-muted);text-align:center;margin-bottom:1rem;">30-Day Money-Back Guarantee</div>
+
+            <div class="enroll-features">
+              <div class="enroll-feature"><span class="icon">✓</span> 42 hours on-demand video</div>
+              <div class="enroll-feature"><span class="icon">✓</span> 18 coding projects</div>
+              <div class="enroll-feature"><span class="icon">✓</span> 160 downloadable resources</div>
+              <div class="enroll-feature"><span class="icon">✓</span> Full lifetime access</div>
+              <div class="enroll-feature"><span class="icon">✓</span> Access on mobile &amp; desktop</div>
+              <div class="enroll-feature"><span class="icon">✓</span> Certificate of completion</div>
+            </div>
+
+            <div style="display:flex;gap:0.5rem;justify-content:center;margin-top:1rem;">
+              <button class="social-btn" style="margin:0;flex:1;padding:0.55rem;">🔗 Share</button>
+              <button class="social-btn" style="margin:0;flex:1;padding:0.55rem;">🎁 Gift</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ DETAIL BODY ══ -->
+  <div class="detail-body">
+
+    <!-- Left: Content -->
+    <div class="detail-content-col">
+
+      <!-- What You'll Learn -->
+      <h2 class="block-title">What you'll learn</h2>
+      <div class="learn-grid">
+        <div class="learn-item"><span class="check">✓</span> Build full-stack apps with React 18 &amp; Next.js 14</div>
+        <div class="learn-item"><span class="check">✓</span> Master TypeScript for large-scale React projects</div>
+        <div class="learn-item"><span class="check">✓</span> Design responsive UIs using Tailwind CSS</div>
+        <div class="learn-item"><span class="check">✓</span> Implement Server Actions &amp; React Server Components</div>
+        <div class="learn-item"><span class="check">✓</span> Database design with Prisma &amp; PostgreSQL</div>
+        <div class="learn-item"><span class="check">✓</span> Authentication with NextAuth.js &amp; JWT</div>
+        <div class="learn-item"><span class="check">✓</span> Deploy to Vercel, AWS &amp; Docker</div>
+        <div class="learn-item"><span class="check">✓</span> Performance optimisation &amp; Core Web Vitals</div>
+        <div class="learn-item"><span class="check">✓</span> Testing with Vitest &amp; Playwright</div>
+        <div class="learn-item"><span class="check">✓</span> Build a SaaS app from scratch — end to end</div>
+      </div>
+
+      <!-- Course Description -->
+      <h2 class="block-title">Course description</h2>
+      <div style="font-size:0.9rem;color:var(--text-muted);line-height:1.8;margin-bottom:2.5rem;">
+        <p style="margin-bottom:1rem;">This is the most comprehensive React and Next.js course on the internet. With over 42 hours of content, 18 hands-on projects, and regular updates, this course is designed to take you from zero to production-ready developer.</p>
+        <p style="margin-bottom:1rem;">You'll start by mastering React fundamentals — hooks, state, props, and the component model — before graduating to Next.js 14's App Router, Server Actions, and cutting-edge features that make modern web apps blazing fast and SEO-friendly.</p>
+        <p>By the end, you'll have built a complete multi-tenant SaaS application with authentication, payments (Stripe), a dashboard, and full deployment pipeline — something you can show to employers and clients immediately.</p>
+      </div>
+
+      <!-- Curriculum -->
+      <h2 class="block-title">Course curriculum <span style="font-size:0.82rem;font-weight:400;color:var(--text-muted);">· 8 sections · 120 lessons · 42 hrs total</span></h2>
+      <div class="curriculum">
+
+        <div class="curriculum-section">
+          <div class="curriculum-header" onclick="toggleSection(this)">
+            <span>Section 1 — JavaScript &amp; ES6+ Refresher</span>
+            <span class="ch-meta">8 lessons · 2h 20m &nbsp; ▼</span>
+          </div>
+          <div class="curriculum-list">
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Variables, Scoping &amp; let/const</div><span class="duration">12:40</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Arrow Functions &amp; Destructuring</div><span class="duration">18:15</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Promises &amp; Async/Await</div><span class="duration">24:30</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Modules — import / export</div><span class="duration">16:00</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Spread, Rest &amp; Optional Chaining</div><span class="duration">14:20</span></div>
+          </div>
+        </div>
+
+        <div class="curriculum-section">
+          <div class="curriculum-header" onclick="toggleSection(this)">
+            <span>Section 2 — React 18 Fundamentals</span>
+            <span class="ch-meta">16 lessons · 6h 10m &nbsp; ▼</span>
+          </div>
+          <div class="curriculum-list">
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> JSX &amp; the Virtual DOM</div><span class="duration">20:10</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> useState &amp; useEffect hooks</div><span class="duration">35:45</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Props &amp; Component Composition</div><span class="duration">28:00</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> useContext &amp; useReducer</div><span class="duration">32:15</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Custom Hooks</div><span class="duration">26:40</span></div>
+          </div>
+        </div>
+
+        <div class="curriculum-section">
+          <div class="curriculum-header" onclick="toggleSection(this)">
+            <span>Section 3 — Next.js 14 App Router</span>
+            <span class="ch-meta">18 lessons · 7h 30m &nbsp; ▼</span>
+          </div>
+          <div class="curriculum-list">
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> File-based routing &amp; Layouts</div><span class="duration">22:30</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> React Server Components explained</div><span class="duration">38:00</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Server Actions &amp; Form handling</div><span class="duration">42:15</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Data fetching &amp; Caching strategies</div><span class="duration">36:50</span></div>
+          </div>
+        </div>
+
+        <div class="curriculum-section">
+          <div class="curriculum-header" onclick="toggleSection(this)">
+            <span>Section 4 — TypeScript for React</span>
+            <span class="ch-meta">12 lessons · 4h 45m &nbsp; ▼</span>
+          </div>
+          <div class="curriculum-list">
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Types, Interfaces &amp; Generics</div><span class="duration">30:00</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Typing Props &amp; State</div><span class="duration">25:20</span></div>
+          </div>
+        </div>
+
+        <div class="curriculum-section">
+          <div class="curriculum-header" onclick="toggleSection(this)">
+            <span>Section 5–8 — Database, Auth, Payments &amp; Deployment</span>
+            <span class="ch-meta">66 lessons · 21h 15m &nbsp; ▼</span>
+          </div>
+          <div class="curriculum-list">
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Prisma ORM &amp; PostgreSQL setup</div><span class="duration">40:00</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> NextAuth.js — OAuth &amp; credentials</div><span class="duration">55:30</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Stripe payments integration</div><span class="duration">48:00</span></div>
+            <div class="curriculum-item"><div class="item-left"><span class="icon">▶</span> Deploy to Vercel &amp; custom domains</div><span class="duration">35:00</span></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Instructor -->
+      <h2 class="block-title">Instructor</h2>
+      <div class="instructor-card">
+        <div class="instructor-profile">
+          <div class="instructor-pic">👩‍💻</div>
+          <div>
+            <div class="instructor-name">Sarah Mitchell</div>
+            <div class="instructor-role">Senior Frontend Engineer · Ex-Google · React Core Contributor</div>
+          </div>
+        </div>
+        <div class="instructor-stats">
+          <div class="istat"><strong>4.9 ★</strong> Instructor rating</div>
+          <div class="istat"><strong>28,400</strong> Students</div>
+          <div class="istat"><strong>6</strong> Courses</div>
+        </div>
+        <p class="instructor-bio">
+          Sarah is a seasoned engineer with 10+ years building large-scale web applications. She spent 5 years at Google working on developer tooling and has contributed to the React open-source project. She is passionate about making modern web development accessible to everyone — regardless of background. Her teaching style is practical, project-driven, and focused on industry standards you'll actually use on the job.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Right sidebar (sticky on desktop) -->
+    <div>
+      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;margin-bottom:1.5rem;">
+        <h3 style="font-family:var(--font-head);font-size:1rem;font-weight:700;margin-bottom:1rem;">Requirements</h3>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:0.6rem;">
+          <li style="display:flex;gap:0.5rem;font-size:0.85rem;color:var(--text-muted);"><span style="color:var(--gold);">•</span> Basic HTML &amp; CSS knowledge</li>
+          <li style="display:flex;gap:0.5rem;font-size:0.85rem;color:var(--text-muted);"><span style="color:var(--gold);">•</span> Fundamental JavaScript understanding</li>
+          <li style="display:flex;gap:0.5rem;font-size:0.85rem;color:var(--text-muted);"><span style="color:var(--gold);">•</span> A computer with internet access</li>
+          <li style="display:flex;gap:0.5rem;font-size:0.85rem;color:var(--text-muted);"><span style="color:var(--gold);">•</span> No prior React experience needed</li>
+        </ul>
+      </div>
+
+      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;">
+        <h3 style="font-family:var(--font-head);font-size:1rem;font-weight:700;margin-bottom:1rem;">This course includes</h3>
+        <div style="display:flex;flex-direction:column;gap:0.6rem;font-size:0.85rem;color:var(--text-muted);">
+          <span>📹 42 hours of on-demand HD video</span>
+          <span>💻 18 hands-on coding projects</span>
+          <span>📁 160 downloadable code files</span>
+          <span>🔄 Lifetime access &amp; free updates</span>
+          <span>📱 Watch on mobile or desktop</span>
+          <span>🗣️ Active community Discord</span>
+          <span>📜 Certificate of completion</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ══ ENROLL TOAST ══ -->
+  <div id="enrollToast" style="display:none;position:fixed;bottom:2rem;right:2rem;z-index:9999;background:var(--bg-card);border:1px solid var(--success);border-radius:var(--radius);padding:1rem 1.5rem;color:var(--success);font-size:0.9rem;font-weight:600;box-shadow:var(--shadow);animation:fadeUp 0.3s ease;">
+    🎉 Enrolled successfully! Check your email for details.
+  </div>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">Edu<span>Nest</span></div>
+          <p>Empowering learners worldwide with career-ready skills.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="courses.html">All Courses</a>
+          <a href="#">Certificates</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="contact.html">Contact</a>
+          <a href="#">About</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="register.html">Register</a>
+          <a href="register.html">Login</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EduNest. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    // Accordion curriculum toggle
+    function toggleSection(header) {
+      const list = header.nextElementSibling;
+      const isOpen = list.classList.contains('open');
+      document.querySelectorAll('.curriculum-list').forEach(l => l.classList.remove('open'));
+      if (!isOpen) list.classList.add('open');
+    }
+
+    // Enroll button
+    function enrollNow(btn) {
+      btn.disabled = true;
+      btn.classList.add('btn-loading');
+      btn.textContent = 'Processing';
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.classList.remove('btn-loading');
+        btn.textContent = '✓ Enrolled!';
+        btn.style.background = 'var(--success)';
+        const toast = document.getElementById('enrollToast');
+        toast.style.display = 'block';
+        setTimeout(() => { toast.style.display = 'none'; }, 4000);
+      }, 1800);
+    }
+  </script>
+</body>
+</html>

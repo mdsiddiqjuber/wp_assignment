@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — EduNest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Edu<span>Nest</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="course-details.html">Details</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="register.html" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══ PAGE HERO ══ -->
+  <div class="page-hero">
+    <div class="section-label">Reach Out</div>
+    <h1 class="page-hero-title">Contact Us</h1>
+    <p class="page-hero-sub">Got a question, feedback, or partnership inquiry? We'd love to hear from you.</p>
+  </div>
+
+  <!-- ══ CONTACT SECTION ══ -->
+  <section class="section">
+    <div class="contact-grid">
+
+      <!-- ── Left: Info ── -->
+      <div class="contact-info">
+        <h2 class="contact-info-title">Let's start a conversation</h2>
+        <p class="contact-info-text">
+          Whether you're a student, an aspiring instructor, or a business looking for team training — our team is here to help. We typically respond within 24 hours on business days.
+        </p>
+
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-item-label">Address</div>
+            <div class="contact-item-value">
+              EduNest Learning Pvt. Ltd.<br />
+              4th Floor, TechHub Plaza,<br />
+              Hitec City, Hyderabad — 500081<br />
+              Telangana, India
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value">
+              <a href="mailto:hello@edunest.in" style="color:var(--gold);">hello@edunest.in</a><br />
+              <a href="mailto:support@edunest.in" style="color:var(--text-muted);font-size:0.85rem;">support@edunest.in</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-item-label">Phone</div>
+            <div class="contact-item-value">
+              <a href="tel:+918008001234" style="color:var(--gold);">+91 80080 01234</a><br />
+              <span style="font-size:0.82rem;color:var(--text-muted);">Mon – Sat, 9 AM – 7 PM IST</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">⏰</div>
+          <div>
+            <div class="contact-item-label">Support Hours</div>
+            <div class="contact-item-value">
+              Monday – Friday: 9 AM – 7 PM IST<br />
+              Saturday: 10 AM – 4 PM IST
+            </div>
+          </div>
+        </div>
+
+        <!-- Social links -->
+        <div>
+          <div style="font-size:0.78rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);margin-bottom:0.75rem;">Follow Us</div>
+          <div class="social-links">
+            <div class="social-link" title="Twitter / X">𝕏</div>
+            <div class="social-link" title="LinkedIn">in</div>
+            <div class="social-link" title="Instagram">📷</div>
+            <div class="social-link" title="YouTube">▶</div>
+            <div class="social-link" title="Discord">💬</div>
+          </div>
+        </div>
+
+        <!-- Map placeholder -->
+        <div style="margin-top:2rem;border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);">
+          <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;display:block;">
+            <rect width="400" height="200" fill="#111827"/>
+            <!-- Grid lines -->
+            <line x1="0" y1="50"  x2="400" y2="50"  stroke="#1e2a42" stroke-width="1"/>
+            <line x1="0" y1="100" x2="400" y2="100" stroke="#1e2a42" stroke-width="1"/>
+            <line x1="0" y1="150" x2="400" y2="150" stroke="#1e2a42" stroke-width="1"/>
+            <line x1="100" y1="0" x2="100" y2="200" stroke="#1e2a42" stroke-width="1"/>
+            <line x1="200" y1="0" x2="200" y2="200" stroke="#1e2a42" stroke-width="1"/>
+            <line x1="300" y1="0" x2="300" y2="200" stroke="#1e2a42" stroke-width="1"/>
+            <!-- Roads -->
+            <rect x="0" y="88" width="400" height="5" rx="2" fill="#1e2a42"/>
+            <rect x="0" y="135" width="400" height="4" rx="2" fill="#1e2a42"/>
+            <rect x="180" y="0" width="5" height="200" rx="2" fill="#1e2a42"/>
+            <rect x="270" y="0" width="4" height="200" rx="2" fill="#1e2a42"/>
+            <!-- Location marker -->
+            <circle cx="220" cy="90" r="20" fill="#e8b44a" opacity="0.2"/>
+            <circle cx="220" cy="90" r="8" fill="#e8b44a"/>
+            <line x1="220" y1="98" x2="220" y2="120" stroke="#e8b44a" stroke-width="2"/>
+            <!-- Label -->
+            <rect x="130" y="115" width="120" height="28" rx="6" fill="#161d2e" stroke="#1e2a42" stroke-width="1"/>
+            <text x="190" y="133" text-anchor="middle" fill="#e8b44a" font-size="10" font-family="sans-serif">EduNest HQ</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- ── Right: Form ── -->
+      <div class="contact-form-wrap">
+        <div class="contact-form-title">Send us a message</div>
+
+        <!-- Toast -->
+        <div class="toast" id="contactToast"></div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="cName">Full Name *</label>
+            <input type="text" id="cName" class="form-control" placeholder="Your name" />
+            <span class="field-error" id="errCName">Please enter your full name.</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cEmail">Email Address *</label>
+            <input type="email" id="cEmail" class="form-control" placeholder="you@example.com" />
+            <span class="field-error" id="errCEmail">Please enter a valid email.</span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="cPhone">Phone (optional)</label>
+            <input type="tel" id="cPhone" class="form-control" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="cSubject">Subject *</label>
+            <div style="position:relative;">
+              <select id="cSubject" class="form-control">
+                <option value="">— Select a topic —</option>
+                <option value="general">General Inquiry</option>
+                <option value="courses">Course Information</option>
+                <option value="technical">Technical Support</option>
+                <option value="billing">Billing &amp; Payments</option>
+                <option value="instructor">Become an Instructor</option>
+                <option value="enterprise">Enterprise / Teams</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <span class="field-error" id="errCSubject">Please select a subject.</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="cMessage">Message *</label>
+          <textarea id="cMessage" class="form-control" rows="6" placeholder="Describe your inquiry in detail — the more context you give, the faster we can help…" oninput="updateChar(this)" maxlength="1000"></textarea>
+          <div class="char-count"><span id="charCount">0</span> / 1000</div>
+          <span class="field-error" id="errCMessage">Message must be at least 20 characters.</span>
+        </div>
+
+        <div class="form-group">
+          <label class="form-check">
+            <input type="checkbox" id="cNewsletter" checked />
+            Subscribe to our newsletter for course updates and learning tips
+          </label>
+        </div>
+
+        <div class="form-group">
+          <label class="form-check">
+            <input type="checkbox" id="cPrivacy" />
+            I agree that EduNest may use my details to respond to this inquiry. View our <a href="#">Privacy Policy</a>. *
+          </label>
+          <span class="field-error" id="errCPrivacy" style="display:none;">You must agree to the privacy notice.</span>
+        </div>
+
+        <button class="btn btn-primary btn-full btn-lg" type="button" onclick="validateContact()">
+          Send Message ✉
+        </button>
+
+        <p style="font-size:0.78rem;color:var(--text-dim);text-align:center;margin-top:1rem;">
+          We aim to respond within 24 hours on business days.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ FAQ STRIP ══ -->
+  <section class="section" style="padding-top:0;">
+    <div class="divider" style="margin-bottom:3rem;"></div>
+    <div class="section-header text-center">
+      <div class="section-label">Quick Answers</div>
+      <h2 class="section-title">Frequently Asked <em>Questions</em></h2>
+    </div>
+    <div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:0.75rem;">
+      <details style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;cursor:pointer;">
+        <summary style="font-weight:600;font-size:0.92rem;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          Do courses come with certificates? <span>+</span>
+        </summary>
+        <p style="font-size:0.85rem;color:var(--text-muted);margin-top:0.75rem;line-height:1.7;">Yes! Every paid course includes a shareable certificate of completion that you can add to your LinkedIn profile or resume. Certificates are available immediately after you complete 100% of the course content and pass any final assessments.</p>
+      </details>
+      <details style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;cursor:pointer;">
+        <summary style="font-weight:600;font-size:0.92rem;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          Can I get a refund if I'm not satisfied? <span>+</span>
+        </summary>
+        <p style="font-size:0.85rem;color:var(--text-muted);margin-top:0.75rem;line-height:1.7;">Absolutely. We offer a 30-day money-back guarantee on all paid courses, no questions asked. Simply contact our support team within 30 days of purchase and we'll process your refund.</p>
+      </details>
+      <details style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;cursor:pointer;">
+        <summary style="font-weight:600;font-size:0.92rem;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          How do I become an instructor? <span>+</span>
+        </summary>
+        <p style="font-size:0.85rem;color:var(--text-muted);margin-top:0.75rem;line-height:1.7;">We're always looking for passionate experts! Use the contact form above and select "Become an Instructor" as the subject. Share a brief description of your expertise and the course topic you'd like to teach. Our team will reach out within 3–5 business days.</p>
+      </details>
+      <details style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:1rem 1.25rem;cursor:pointer;">
+        <summary style="font-weight:600;font-size:0.92rem;list-style:none;display:flex;justify-content:space-between;align-items:center;">
+          Do you offer team or corporate plans? <span>+</span>
+        </summary>
+        <p style="font-size:0.85rem;color:var(--text-muted);margin-top:0.75rem;line-height:1.7;">Yes! EduNest for Teams gives your whole organisation access to our full course library at discounted rates, plus a dedicated account manager, team analytics, and custom learning paths. Contact us for a tailored quote.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">Edu<span>Nest</span></div>
+          <p>Empowering learners worldwide with career-ready skills and industry-expert instruction.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="courses.html">All Courses</a>
+          <a href="course-details.html">Course Details</a>
+          <a href="#">Certificates</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="register.html">Register</a>
+          <a href="register.html">Login</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EduNest. All rights reserved.</span>
+        <span>Made with ♥ for learners everywhere</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    function updateChar(ta) {
+      document.getElementById('charCount').textContent = ta.value.length;
+    }
+
+    function showToast(id, type, msg) {
+      const t = document.getElementById(id);
+      t.className = 'toast ' + type;
+      t.textContent = msg;
+      t.style.display = 'flex';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setError(fieldId, errId, show) {
+      const field = document.getElementById(fieldId);
+      const err = document.getElementById(errId);
+      if (!field || !err) return;
+      field.classList.toggle('error', show);
+      field.classList.toggle('success', !show && field.value.trim() !== '');
+      err.classList.toggle('show', show);
+    }
+
+    function validateContact() {
+      let valid = true;
+      const t = document.getElementById('contactToast');
+      t.style.display = 'none'; t.className = 'toast';
+
+      const name = document.getElementById('cName').value.trim();
+      if (name.length < 2) { setError('cName', 'errCName', true); valid = false; }
+      else                  { setError('cName', 'errCName', false); }
+
+      const email = document.getElementById('cEmail').value.trim();
+      const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!re.test(email)) { setError('cEmail', 'errCEmail', true); valid = false; }
+      else                  { setError('cEmail', 'errCEmail', false); }
+
+      const subject = document.getElementById('cSubject').value;
+      if (!subject) { setError('cSubject', 'errCSubject', true); valid = false; }
+      else          { setError('cSubject', 'errCSubject', false); }
+
+      const msg = document.getElementById('cMessage').value.trim();
+      if (msg.length < 20) { setError('cMessage', 'errCMessage', true); valid = false; }
+      else                  { setError('cMessage', 'errCMessage', false); }
+
+      const privacy = document.getElementById('cPrivacy').checked;
+      const errPrv = document.getElementById('errCPrivacy');
+      if (!privacy) { errPrv.style.display = 'block'; valid = false; }
+      else          { errPrv.style.display = 'none'; }
+
+      if (!valid) {
+        showToast('contactToast', 'error', '⚠ Please fill in all required fields correctly.');
+        return;
+      }
+
+      const btn = document.querySelector('.contact-form-wrap .btn-primary');
+      btn.disabled = true;
+      btn.classList.add('btn-loading');
+      btn.textContent = 'Sending message';
+
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.classList.remove('btn-loading');
+        btn.textContent = 'Send Message ✉';
+        showToast('contactToast', 'success',
+          `✓ Thanks, ${name}! Your message has been sent. We'll reply to ${email} within 24 hours.`);
+        // Reset
+        ['cName','cEmail','cPhone','cMessage'].forEach(id => {
+          const el = document.getElementById(id);
+          el.value = '';
+          el.className = 'form-control';
+        });
+        document.getElementById('cSubject').value = '';
+        document.getElementById('charCount').textContent = '0';
+        document.getElementById('cPrivacy').checked = false;
+      }, 1800);
+    }
+  </script>
+</body>
+</html>

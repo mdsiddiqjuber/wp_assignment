@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  courses.xml — EduNest Website Data
+  Stores all course information used by the website.
+  Validated against courses.xsd
+-->
+<catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="courses.xsd">
+
+  <metadata>
+    <siteName>EduNest</siteName>
+    <siteTagline>Learn Without Limits</siteTagline>
+    <contactEmail>hello@edunest.in</contactEmail>
+    <lastUpdated>2025-11-15</lastUpdated>
+    <totalCourses>9</totalCourses>
+  </metadata>
+
+  <courses>
+
+    <course id="C001">
+      <title>Complete React &amp; Next.js Developer Bootcamp</title>
+      <category>Web Development</category>
+      <subcategory>Frontend</subcategory>
+      <level>Beginner to Advanced</level>
+      <instructor>
+        <name>Sarah Mitchell</name>
+        <title>Senior Frontend Engineer</title>
+        <company>Ex-Google</company>
+        <rating>4.9</rating>
+        <totalStudents>28400</totalStudents>
+      </instructor>
+      <pricing>
+        <originalPrice currency="INR">8999</originalPrice>
+        <discountedPrice currency="INR">1999</discountedPrice>
+        <discountPercent>78</discountPercent>
+        <isFree>false</isFree>
+      </pricing>
+      <rating>
+        <score>4.9</score>
+        <reviewCount>8420</reviewCount>
+        <stars>5</stars>
+      </rating>
+      <duration>
+        <totalHours>42</totalHours>
+        <totalLessons>120</totalLessons>
+        <sections>8</sections>
+      </duration>
+      <tags>
+        <tag>React</tag>
+        <tag>Next.js</tag>
+        <tag>TypeScript</tag>
+        <tag>Tailwind CSS</tag>
+        <tag>Prisma</tag>
+      </tags>
+      <description>Go from absolute beginner to building production-ready full-stack applications with React 18, Next.js 14, TypeScript, and modern tooling.</description>
+      <badge>Bestseller</badge>
+      <lastUpdated>2025-11-01</lastUpdated>
+      <language>English</language>
+      <subtitles>Hindi</subtitles>
+      <certificate>true</certificate>
+      <enrolledStudents>52300</enrolledStudents>
+    </course>
+
+    <course id="C002">
+      <title>Python for Data Science &amp; Machine Learning</title>
+      <category>Data Science</category>
+      <subcategory>Machine Learning</subcategory>
+      <level>Intermediate</level>
+      <instructor>
+        <name>Dr. Arjun Mehta</name>
+        <title>Lead Data Scientist</title>
+        <company>Ex-Amazon</company>
+        <rating>4.8</rating>
+        <totalStudents>18600</totalStudents>
+      </instructor>
+      <pricing>
+        <originalPrice currency="INR">9999</originalPrice>
+        <discountedPrice currency="INR">2499</discountedPrice>
+        <discountPercent>75</discountPercent>
+        <isFree>false</isFree>
+      </pricing>
+      <rating>
+        <score>4.8</score>
+        <reviewCount>6150</reviewCount>
+        <stars>5</stars>
+      </rating>
+      <duration>
+        <totalHours>38</totalHours>
+        <totalLessons>96</totalLessons>
+        <sections>7</sections>
+      </duration>
+      <tags>
+        <tag>Python</tag>
+        <tag>Pandas</tag>
+        <tag>NumPy</tag>
+        <tag>Scikit-Learn</tag>
+        <tag>Matplotlib</tag>
+      </tags>
+      <description>Master Python for data analysis, visualisation, and machine learning. Build real-world ML models from scratch.</description>
+      <badge>New</badge>
+      <lastUpdated>2025-10-20</lastUpdated>
+      <language>English</language>
+      <subtitles>Hindi</subtitles>
+      <certificate>true</certificate>
+      <enrolledStudents>34100</enrolledStudents>
+    </course>
+
+    <course id="C003">
+      <title>AWS Certified Solutions Architect — Associate</title>
+      <category>Cloud Computing</category>
+      <subcategory>DevOps</subcategory>
+      <level>Intermediate</level>
+      <instructor>
+        <name>Priya Sharma</name>
+        <title>Cloud Solutions Architect</title>
+        <company>AWS Partner</company>
+        <rating>4.7</rating>
+        <totalStudents>14200</totalStudents>
+      </instructor>
+      <pricing>
+        <originalPrice currency="INR">0</originalPrice>
+        <discountedPrice currency="INR">0</discountedPrice>
+        <discountPercent>0</discountPercent>
+        <isFree>true</isFree>
+      </pricing>
+      <rating>
+        <score>4.7</score>
+        <reviewCount>4820</reviewCount>
+        <stars>4</stars>
+      </rating>
+      <duration>
+        <totalHours>30</totalHours>
+        <totalLessons>80</totalLessons>
+        <sections>6</sections>
+      </duration>
+      <tags>
+        <tag>AWS</tag>
+        <tag>Cloud</tag>
+        <tag>EC2</tag>
+        <tag>S3</tag>
+        <tag>Lambda</tag>
+      </tags>
+      <description>Prepare for the AWS SAA-C03 exam with hands-on labs, practice tests, and real-world architecture scenarios.</description>
+      <badge></badge>
+      <lastUpdated>2025-09-15</lastUpdated>
+      <language>English</language>
+      <subtitles>Telugu</subtitles>
+      <certificate>true</certificate>
+      <enrolledStudents>28900</enrolledStudents>
+    </course>
+
+    <course id="C004">
+      <title>UI/UX Design Mastery with Figma</title>
+      <category>Design</category>
+      <subcategory>UI/UX</subcategory>
+      <level>Beginner to Intermediate</level>
+      <instructor>
+        <name>Neha Kapoor</name>
+        <title>Product Designer</title>
+        <company>Ex-Flipkart</company>
+        <rating>4.9</rating>
+        <totalStudents>9800</totalStudents>
+      </instructor>
+      <pricing>
+        <originalPrice currency="INR">6999</originalPrice>
+        <discountedPrice currency="INR">1799</discountedPrice>
+        <discountPercent>74</discountPercent>
+        <isFree>false</isFree>
+      </pricing>
+      <rating>
+        <score>4.9</score>
+        <reviewCount>3960</reviewCount>
+        <stars>5</stars>
+      </rating>
+      <duration>
+        <totalHours>28</totalHours>
+        <totalLessons>72</totalLessons>
+        <sections>5</sections>
+      </duration>
+      <tags>
+        <tag>Figma</tag>
+        <tag>UI Design</tag>
+        <tag>UX Research</tag>
+        <tag>Prototyping</tag>
+        <tag>Design Systems</tag>
+      </tags>
+      <description>Learn UI/UX design principles, user research, wireframing, prototyping, and build a professional design portfolio in Figma.</description>
+      <badge></badge>
+      <lastUpdated>2025-10-05</lastUpdated>
+      <language>English</language>
+      <subtitles>Hindi</subtitles>
+      <certificate>true</certificate>
+      <enrolledStudents>18500</enrolledStudents>
+    </course>
+
+    <course id="C005">
+      <title>Flutter &amp; Dart — Build Native Apps</title>
+      <category>Mobile Development</category>
+      <subcategory>Cross-Platform</subcategory>
+      <level>Beginner to Advanced</level>
+      <instructor>
+        <name>Vikram Nair</name>
+        <title>Mobile App Developer</title>
+        <company>Ex-Ola</company>
+        <rating>4.8</rating>
+        <totalStudents>12400</totalStudents>
+      </instructor>
+      <pricing>
+        <originalPrice currency="INR">8499</originalPrice>
+        <discountedPrice currency="INR">2199</discountedPrice>
+        <discountPercent>74</discountPercent>
+        <isFree>false</isFree>
+      </pricing>
+      <rating>
+        <score>4.8</score>
+        <reviewCount>5210</reviewCount>
+        <stars>5</stars>
+      </rating>
+      <duration>
+        <totalHours>35</totalHours>
+        <totalLessons>92</totalLessons>
+        <sections>7</sections>
+      </duration>
+      <tags>
+        <tag>Flutter</tag>
+        <tag>Dart</tag>
+        <tag>Android</tag>
+        <tag>iOS</tag>
+        <tag>Firebase</tag>
+      </tags>
+      <description>Build beautiful, natively compiled apps for Android and iOS from a single codebase using Flutter and Dart.</description>
+      <badge>Hot</badge>
+      <lastUpdated>2025-11-10</lastUpdated>
+      <language>English</language>
+      <subtitles>Hindi</subtitles>
+      <certificate>true</certificate>
+      <enrolledStudents>22100</enrolledStudents>
+    </course>
+
+    <course id="C006">
+      <title>Ethical Hacking &amp; Penetration Testing</title>
+      <category>Cybersecurity</category>
+      <subcategory>Ethical Hacking</subcategory>
+      <level>Intermediate to Advanced</level>
+      <instructor>
+        <name>Rohan Desai</name>
+        <title>Certified Ethical Hacker</title>
+        <company>Security Consultant</company>
+        <rating>4.7</rating>
+        <totalStudents>8900</totalStudents>
+      </instructor>
+      <pricing>
+        <originalPrice currency="INR">12999</originalPrice>
+        <discountedPrice currency="INR">3499</discountedPrice>
+        <discountPercent>73</discountPercent>
+        <isFree>false</isFree>
+      </pricing>
+      <rating>
+        <score>4.7</score>
+        <reviewCount>2840</reviewCount>
+        <stars>4</stars>
+      </rating>
+      <duration>
+        <totalHours>45</totalHours>
+        <totalLessons>130</totalLessons>
+        <sections>10</sections>
+      </duration>
+      <tags>
+        <tag>Ethical Hacking</tag>
+        <tag>Kali Linux</tag>
+        <tag>Network Security</tag>
+        <tag>CEH</tag>
+        <tag>OWASP</tag>
+      </tags>
+      <description>Learn offensive and defensive security techniques, perform penetration tests, and prepare for the CEH certification.</description>
+      <badge></badge>
+      <lastUpdated>2025-08-25</lastUpdated>
+      <language>English</language>
+      <subtitles>Hindi</subtitles>
+      <certificate>true</certificate>
+      <enrolledStudents>11600</enrolledStudents>
+    </course>
+
+    <course id="C007">
+      <title>Deep Learning with TensorFlow &amp; PyTorch</title>
+      <category>Data Science</category>
+      <subcategory>Deep Learning</subcategory>
+      <level>Advanced</level>
+      <instructor>
+        <name>Dr. Arjun Mehta</name>
+        <title>Lead Data Scientist</title>
+        <company>Ex-Amazon</company>
+        <rating>4.9</rating>
+        <totalStudents>18600</totalStudents>
+      </instructor>
+      <pricing>
+        <originalPrice currency="INR">10999</originalPrice>
+        <discountedPrice currency="INR">3299</discountedPrice>
+        <discountPercent>70</discountPercent>
+        <isFree>false</isFree>
+      </pricing>
+      <rating>
+        <score>4.9</score>
+        <reviewCount>7300</reviewCount>
+        <stars>5</stars>
+      </rating>
+      <duration>
+        <totalHours>52</totalHours>
+        <totalLessons>148</totalLessons>
+        <sections>11</sections>
+      </duration>
+      <tags>
+        <tag>TensorFlow</tag>
+        <tag>PyTorch</tag>
+        <tag>CNN</tag>
+        <tag>RNN</tag>
+        <tag>Transformers</tag>
+      </tags>
+      <description>Master deep learning fundamentals and advanced architectures. Build CNNs, RNNs, GANs, and Transformer models from scratch.</description>
+      <badge></badge>
+      <lastUpdated>2025-10-30</lastUpdated>
+      <language>English</language>
+      <subtitles>Hindi</subtitles>
+      <certificate>true</certificate>
+      <enrolledStudents>29800</enrolledStudents>
+    </course>
+
+    <course id="C008">
+      <title>Node.js, Express &amp; MongoDB Backend Mastery</title>
+      <category>Web Development</category>
+      <subcategory>Backend</subcategory>
+      <level>Intermediate</level>
+      <instructor>
+        <name>Ankit Joshi</name>
+        <title>Full-Stack Developer</title>
+        <company>Startup Founder</company>
+        <rating>4.6</rating>
+        <totalStudents>7200</totalStudents>
+      </instructor>
+      <pricing>
+        <originalPrice currency="INR">5999</originalPrice>
+        <discountedPrice currency="INR">1499</discountedPrice>
+        <discountPercent>75</discountPercent>
+        <isFree>false</isFree>
+      </pricing>
+      <rating>
+        <score>4.6</score>
+        <reviewCount>3120</reviewCount>
+        <stars>4</stars>
+      </rating>
+      <duration>
+        <totalHours>33</totalHours>
+        <totalLessons>88</totalLessons>
+        <sections>6</sections>
+      </duration>
+      <tags>
+        <tag>Node.js</tag>
+        <tag>Express</tag>
+        <tag>MongoDB</tag>
+        <tag>REST API</tag>
+        <tag>JWT</tag>
+      </tags>
+      <description>Build scalable REST APIs and full-stack web apps using Node.js, Express, MongoDB and modern backend patterns.</description>
+      <badge>Popular</badge>
+      <lastUpdated>2025-09-28</lastUpdated>
+      <language>English</language>
+      <subtitles>Hindi</subtitles>
+      <certificate>true</certificate>
+      <enrolledStudents>16400</enrolledStudents>
+    </course>
+
+    <course id="C009">
+      <title>Docker &amp; Kubernetes for DevOps Engineers</title>
+      <category>Cloud Computing</category>
+      <subcategory>DevOps</subcategory>
+      <level>Intermediate to Advanced</level>
+      <instructor>
+        <name>Priya Sharma</name>
+        <title>Cloud Solutions Architect</title>
+        <company>AWS Partner</company>
+        <rating>4.8</rating>
+        <totalStudents>14200</totalStudents>
+      </instructor>
+      <pricing>
+        <originalPrice currency="INR">9999</originalPrice>
+        <discountedPrice currency="INR">2799</discountedPrice>
+        <discountPercent>72</discountPercent>
+        <isFree>false</isFree>
+      </pricing>
+      <rating>
+        <score>4.8</score>
+        <reviewCount>2610</reviewCount>
+        <stars>5</stars>
+      </rating>
+      <duration>
+        <totalHours>26</totalHours>
+        <totalLessons>70</totalLessons>
+        <sections>5</sections>
+      </duration>
+      <tags>
+        <tag>Docker</tag>
+        <tag>Kubernetes</tag>
+        <tag>CI/CD</tag>
+        <tag>Helm</tag>
+        <tag>DevOps</tag>
+      </tags>
+      <description>Learn containerisation with Docker and orchestration with Kubernetes. Build and automate complete CI/CD pipelines.</description>
+      <badge></badge>
+      <lastUpdated>2025-11-05</lastUpdated>
+      <language>English</language>
+      <subtitles>Hindi</subtitles>
+      <certificate>true</certificate>
+      <enrolledStudents>10200</enrolledStudents>
+    </course>
+
+  </courses>
+
+</catalog>

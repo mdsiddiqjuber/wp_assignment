@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses — EduNest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Edu<span>Nest</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html" class="active">Courses</a></li>
+      <li><a href="course-details.html">Details</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="register.html" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══ PAGE HERO ══ -->
+  <div class="page-hero">
+    <div class="section-label">Explore</div>
+    <h1 class="page-hero-title">All Courses</h1>
+    <p class="page-hero-sub">200+ expert-crafted courses across technology, design, business, and more.</p>
+  </div>
+
+  <!-- ══ COURSES SECTION ══ -->
+  <section class="section">
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <span class="filter-label">Category:</span>
+      <div class="filter-chips">
+        <button class="chip active" onclick="filterCourses('all', this)">All</button>
+        <button class="chip" onclick="filterCourses('webdev', this)">Web Dev</button>
+        <button class="chip" onclick="filterCourses('data', this)">Data Science</button>
+        <button class="chip" onclick="filterCourses('cloud', this)">Cloud / DevOps</button>
+        <button class="chip" onclick="filterCourses('design', this)">UI / UX Design</button>
+        <button class="chip" onclick="filterCourses('mobile', this)">Mobile Dev</button>
+        <button class="chip" onclick="filterCourses('cybersec', this)">Cybersecurity</button>
+      </div>
+      <div class="filter-search">
+        <input type="text" placeholder="🔍  Search courses…" id="searchInput" oninput="searchCourses()" />
+      </div>
+    </div>
+
+    <!-- Results count -->
+    <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:1.5rem;" id="resultCount">Showing 9 courses</p>
+
+    <!-- Courses Grid -->
+    <div class="courses-grid" id="coursesGrid">
+
+      <!-- Card 1 -->
+      <div class="course-card" data-category="webdev" data-title="complete react nextjs developer bootcamp">
+        <div class="course-thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="400" height="225" fill="#0f1628"/>
+            <circle cx="200" cy="112" r="70" fill="#4f8ef7" opacity="0.08"/>
+            <text x="200" y="128" text-anchor="middle" fill="#4f8ef7" font-size="60" opacity="0.7">⚛</text>
+            <rect x="20" y="185" width="160" height="6" rx="3" fill="#4f8ef7" opacity="0.3"/>
+          </svg>
+          <div class="badge">Bestseller</div>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Web Dev</span>
+            <span class="course-duration">⏱ 42 hrs</span>
+          </div>
+          <div class="course-title">Complete React &amp; Next.js Developer Bootcamp</div>
+          <div class="course-instructor">by <span>Sarah Mitchell</span></div>
+          <div class="course-rating">
+            <div class="stars">★★★★★</div>
+            <span class="rating-val">4.9</span>
+            <span class="rating-count">(8,420)</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">₹1,999</span>
+            <a href="course-details.html"><button class="course-enroll">Enroll Now</button></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="course-card" data-category="data" data-title="python data science machine learning">
+        <div class="course-thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="400" height="225" fill="#0f1628"/>
+            <circle cx="200" cy="112" r="70" fill="#e8b44a" opacity="0.08"/>
+            <text x="200" y="128" text-anchor="middle" fill="#e8b44a" font-size="58" opacity="0.7">🐍</text>
+            <rect x="20" y="185" width="200" height="6" rx="3" fill="#e8b44a" opacity="0.3"/>
+          </svg>
+          <div class="badge">New</div>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Data Science</span>
+            <span class="course-duration">⏱ 38 hrs</span>
+          </div>
+          <div class="course-title">Python for Data Science &amp; Machine Learning</div>
+          <div class="course-instructor">by <span>Dr. Arjun Mehta</span></div>
+          <div class="course-rating">
+            <div class="stars">★★★★★</div>
+            <span class="rating-val">4.8</span>
+            <span class="rating-count">(6,150)</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">₹2,499</span>
+            <a href="course-details.html"><button class="course-enroll">Enroll Now</button></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="course-card" data-category="cloud" data-title="aws certified solutions architect cloud">
+        <div class="course-thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="400" height="225" fill="#0f1628"/>
+            <circle cx="200" cy="112" r="70" fill="#3ecf8e" opacity="0.08"/>
+            <text x="200" y="128" text-anchor="middle" fill="#3ecf8e" font-size="58" opacity="0.7">☁</text>
+            <rect x="20" y="185" width="180" height="6" rx="3" fill="#3ecf8e" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Cloud / DevOps</span>
+            <span class="course-duration">⏱ 30 hrs</span>
+          </div>
+          <div class="course-title">AWS Certified Solutions Architect — Associate</div>
+          <div class="course-instructor">by <span>Priya Sharma</span></div>
+          <div class="course-rating">
+            <div class="stars">★★★★☆</div>
+            <span class="rating-val">4.7</span>
+            <span class="rating-count">(4,820)</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price price-free">FREE</span>
+            <a href="course-details.html"><button class="course-enroll">Enroll Now</button></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="course-card" data-category="design" data-title="ui ux design figma product design">
+        <div class="course-thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="400" height="225" fill="#0f1628"/>
+            <circle cx="200" cy="112" r="70" fill="#e05c6b" opacity="0.08"/>
+            <text x="200" y="128" text-anchor="middle" fill="#e05c6b" font-size="58" opacity="0.7">🎨</text>
+            <rect x="20" y="185" width="160" height="6" rx="3" fill="#e05c6b" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">UI / UX Design</span>
+            <span class="course-duration">⏱ 28 hrs</span>
+          </div>
+          <div class="course-title">UI/UX Design Mastery with Figma</div>
+          <div class="course-instructor">by <span>Neha Kapoor</span></div>
+          <div class="course-rating">
+            <div class="stars">★★★★★</div>
+            <span class="rating-val">4.9</span>
+            <span class="rating-count">(3,960)</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">₹1,799</span>
+            <a href="course-details.html"><button class="course-enroll">Enroll Now</button></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="course-card" data-category="mobile" data-title="flutter dart mobile app development">
+        <div class="course-thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="400" height="225" fill="#0f1628"/>
+            <circle cx="200" cy="112" r="70" fill="#4f8ef7" opacity="0.08"/>
+            <text x="200" y="128" text-anchor="middle" fill="#4f8ef7" font-size="58" opacity="0.7">📱</text>
+            <rect x="20" y="185" width="140" height="6" rx="3" fill="#4f8ef7" opacity="0.3"/>
+          </svg>
+          <div class="badge">Hot</div>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Mobile Dev</span>
+            <span class="course-duration">⏱ 35 hrs</span>
+          </div>
+          <div class="course-title">Flutter &amp; Dart — Build Native Apps</div>
+          <div class="course-instructor">by <span>Vikram Nair</span></div>
+          <div class="course-rating">
+            <div class="stars">★★★★★</div>
+            <span class="rating-val">4.8</span>
+            <span class="rating-count">(5,210)</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">₹2,199</span>
+            <a href="course-details.html"><button class="course-enroll">Enroll Now</button></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="course-card" data-category="cybersec" data-title="ethical hacking cybersecurity penetration testing">
+        <div class="course-thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="400" height="225" fill="#0f1628"/>
+            <circle cx="200" cy="112" r="70" fill="#e8b44a" opacity="0.08"/>
+            <text x="200" y="128" text-anchor="middle" fill="#e8b44a" font-size="58" opacity="0.7">🔐</text>
+            <rect x="20" y="185" width="190" height="6" rx="3" fill="#e8b44a" opacity="0.3"/>
+          </svg>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Cybersecurity</span>
+            <span class="course-duration">⏱ 45 hrs</span>
+          </div>
+          <div class="course-title">Ethical Hacking &amp; Penetration Testing</div>
+          <div class="course-instructor">by <span>Rohan Desai</span></div>
+          <div class="course-rating">
+            <div class="stars">★★★★☆</div>
+            <span class="rating-val">4.7</span>
+            <span class="rating-count">(2,840)</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">₹3,499</span>
+            <a href="course-details.html"><button class="course-enroll">Enroll Now</button></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="course-card" data-category="data" data-title="deep learning tensorflow neural networks ai">
+        <div class="course-thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="400" height="225" fill="#0f1628"/>
+            <circle cx="200" cy="112" r="70" fill="#3ecf8e" opacity="0.08"/>
+            <text x="200" y="128" text-anchor="middle" fill="#3ecf8e" font-size="58" opacity="0.7">🤖</text>
+          </svg>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Data Science</span>
+            <span class="course-duration">⏱ 52 hrs</span>
+          </div>
+          <div class="course-title">Deep Learning with TensorFlow &amp; PyTorch</div>
+          <div class="course-instructor">by <span>Dr. Arjun Mehta</span></div>
+          <div class="course-rating">
+            <div class="stars">★★★★★</div>
+            <span class="rating-val">4.9</span>
+            <span class="rating-count">(7,300)</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">₹3,299</span>
+            <a href="course-details.html"><button class="course-enroll">Enroll Now</button></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="course-card" data-category="webdev" data-title="node express mongodb backend api development">
+        <div class="course-thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="400" height="225" fill="#0f1628"/>
+            <circle cx="200" cy="112" r="70" fill="#3ecf8e" opacity="0.08"/>
+            <text x="200" y="128" text-anchor="middle" fill="#3ecf8e" font-size="58" opacity="0.7">🟢</text>
+          </svg>
+          <div class="badge">Popular</div>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Web Dev</span>
+            <span class="course-duration">⏱ 33 hrs</span>
+          </div>
+          <div class="course-title">Node.js, Express &amp; MongoDB Backend Mastery</div>
+          <div class="course-instructor">by <span>Ankit Joshi</span></div>
+          <div class="course-rating">
+            <div class="stars">★★★★☆</div>
+            <span class="rating-val">4.6</span>
+            <span class="rating-count">(3,120)</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">₹1,499</span>
+            <a href="course-details.html"><button class="course-enroll">Enroll Now</button></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="course-card" data-category="cloud" data-title="docker kubernetes devops containerization">
+        <div class="course-thumb">
+          <svg viewBox="0 0 400 225" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+            <rect width="400" height="225" fill="#0f1628"/>
+            <circle cx="200" cy="112" r="70" fill="#4f8ef7" opacity="0.08"/>
+            <text x="200" y="128" text-anchor="middle" fill="#4f8ef7" font-size="58" opacity="0.7">🐳</text>
+          </svg>
+        </div>
+        <div class="course-body">
+          <div class="course-meta">
+            <span class="course-category">Cloud / DevOps</span>
+            <span class="course-duration">⏱ 26 hrs</span>
+          </div>
+          <div class="course-title">Docker &amp; Kubernetes for DevOps Engineers</div>
+          <div class="course-instructor">by <span>Priya Sharma</span></div>
+          <div class="course-rating">
+            <div class="stars">★★★★★</div>
+            <span class="rating-val">4.8</span>
+            <span class="rating-count">(2,610)</span>
+          </div>
+          <div class="course-footer">
+            <span class="course-price">₹2,799</span>
+            <a href="course-details.html"><button class="course-enroll">Enroll Now</button></a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /courses-grid -->
+
+    <!-- Empty state -->
+    <div id="emptyState" style="display:none;text-align:center;padding:4rem 0;color:var(--text-muted);">
+      <div style="font-size:3rem;margin-bottom:1rem;">🔍</div>
+      <div style="font-weight:600;margin-bottom:0.5rem;">No courses found</div>
+      <div style="font-size:0.88rem;">Try a different search or category filter.</div>
+    </div>
+
+  </section>
+
+  <!-- ══ CTA ══ -->
+  <section class="cta-banner">
+    <h2 class="cta-title">Can't find what you need? <em>We'll notify you.</em></h2>
+    <p class="cta-sub">New courses are added every week. Subscribe and get notified when your topic drops.</p>
+    <div class="cta-actions">
+      <a href="register.html" class="btn btn-primary btn-lg">Get Notified</a>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">Edu<span>Nest</span></div>
+          <p>Empowering learners worldwide with career-ready skills and industry-expert instruction.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="courses.html">All Courses</a>
+          <a href="course-details.html">Course Details</a>
+          <a href="#">Certificates</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <a href="register.html">Register</a>
+          <a href="register.html">Login</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EduNest. All rights reserved.</span>
+        <span>Made with ♥ for learners everywhere</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    // Category filter
+    function filterCourses(cat, btn) {
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      const cards = document.querySelectorAll('.course-card');
+      let visible = 0;
+      cards.forEach(card => {
+        const match = cat === 'all' || card.dataset.category === cat;
+        card.style.display = match ? '' : 'none';
+        if (match) visible++;
+      });
+      updateCount(visible);
+      toggleEmpty(visible);
+    }
+
+    // Search
+    function searchCourses() {
+      const query = document.getElementById('searchInput').value.toLowerCase();
+      const cards = document.querySelectorAll('.course-card');
+      let visible = 0;
+      cards.forEach(card => {
+        const title = card.dataset.title || '';
+        const match = title.includes(query);
+        card.style.display = match ? '' : 'none';
+        if (match) visible++;
+      });
+      updateCount(visible);
+      toggleEmpty(visible);
+    }
+
+    function updateCount(n) {
+      document.getElementById('resultCount').textContent = `Showing ${n} course${n !== 1 ? 's' : ''}`;
+    }
+    function toggleEmpty(n) {
+      document.getElementById('emptyState').style.display = n === 0 ? 'block' : 'none';
+      document.getElementById('coursesGrid').style.display = n === 0 ? 'none' : '';
+    }
+  </script>
+</body>
+</html>

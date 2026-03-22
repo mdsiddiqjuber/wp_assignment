@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register / Login — EduNest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">Edu<span>Nest</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="course-details.html">Details</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="register.html" class="nav-cta active">Get Started</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══ AUTH PAGE ══ -->
+  <div class="auth-page">
+    <div class="auth-box">
+
+      <div class="auth-logo">Edu<span>Nest</span></div>
+      <p style="text-align:center;font-size:0.85rem;color:var(--text-muted);margin-bottom:0.25rem;">Your gateway to expert-led learning</p>
+
+      <!-- Tabs -->
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="tabRegister" onclick="switchTab('register')">Create Account</button>
+        <button class="auth-tab" id="tabLogin" onclick="switchTab('login')">Sign In</button>
+      </div>
+
+      <!-- ── REGISTER FORM ── -->
+      <div class="auth-form active" id="formRegister">
+
+        <!-- Toast -->
+        <div class="toast" id="regToast"></div>
+
+        <!-- Social -->
+        <button class="social-btn" type="button">
+          <span>🔵</span> Continue with Google
+        </button>
+        <button class="social-btn" type="button">
+          <span>⚫</span> Continue with GitHub
+        </button>
+
+        <div class="auth-divider">or register with email</div>
+
+        <!-- Name row -->
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label" for="regFirstName">First Name</label>
+            <input type="text" id="regFirstName" class="form-control" placeholder="Rahul" autocomplete="given-name" />
+            <span class="field-error" id="errFirstName">Please enter your first name.</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="regLastName">Last Name</label>
+            <input type="text" id="regLastName" class="form-control" placeholder="Verma" autocomplete="family-name" />
+            <span class="field-error" id="errLastName">Please enter your last name.</span>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label class="form-label" for="regEmail">Email Address</label>
+          <input type="email" id="regEmail" class="form-control" placeholder="rahul@example.com" autocomplete="email" />
+          <span class="field-error" id="errRegEmail">Please enter a valid email address.</span>
+        </div>
+
+        <!-- Phone -->
+        <div class="form-group">
+          <label class="form-label" for="regPhone">Phone Number</label>
+          <input type="tel" id="regPhone" class="form-control" placeholder="+91 98765 43210" autocomplete="tel" />
+          <span class="field-error" id="errPhone">Please enter a valid 10-digit phone number.</span>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label class="form-label" for="regPassword">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="regPassword" class="form-control" placeholder="Create a strong password" autocomplete="new-password" oninput="checkStrength(this.value)" />
+            <button class="password-toggle" type="button" onclick="togglePwd('regPassword', this)">👁</button>
+          </div>
+          <div class="strength-bar"><div class="strength-fill" id="strengthFill"></div></div>
+          <div class="strength-text" id="strengthText">Password strength</div>
+          <span class="field-error" id="errRegPassword">Password must be at least 8 characters with a number and special character.</span>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="form-group">
+          <label class="form-label" for="regConfirm">Confirm Password</label>
+          <div class="password-wrap">
+            <input type="password" id="regConfirm" class="form-control" placeholder="Repeat your password" autocomplete="new-password" />
+            <button class="password-toggle" type="button" onclick="togglePwd('regConfirm', this)">👁</button>
+          </div>
+          <span class="field-error" id="errConfirm">Passwords do not match.</span>
+          <span class="field-success" id="okConfirm">✓ Passwords match!</span>
+        </div>
+
+        <!-- Terms -->
+        <div class="form-group">
+          <label class="form-check">
+            <input type="checkbox" id="regTerms" />
+            I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+          </label>
+          <span class="field-error" id="errTerms" style="display:none;">You must accept the terms to continue.</span>
+        </div>
+
+        <button class="btn btn-primary btn-full btn-lg" type="button" onclick="validateRegister()">
+          Create My Account
+        </button>
+
+        <p style="text-align:center;font-size:0.8rem;color:var(--text-muted);margin-top:1rem;">
+          Already have an account? <a href="#" style="color:var(--gold);" onclick="switchTab('login')">Sign in</a>
+        </p>
+      </div>
+
+      <!-- ── LOGIN FORM ── -->
+      <div class="auth-form" id="formLogin">
+
+        <!-- Toast -->
+        <div class="toast" id="loginToast"></div>
+
+        <!-- Social -->
+        <button class="social-btn" type="button">
+          <span>🔵</span> Continue with Google
+        </button>
+        <button class="social-btn" type="button">
+          <span>⚫</span> Continue with GitHub
+        </button>
+
+        <div class="auth-divider">or sign in with email</div>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label class="form-label" for="loginEmail">Email Address</label>
+          <input type="email" id="loginEmail" class="form-control" placeholder="rahul@example.com" autocomplete="email" />
+          <span class="field-error" id="errLoginEmail">Please enter a valid email address.</span>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label class="form-label" for="loginPassword">Password</label>
+          <div class="password-wrap">
+            <input type="password" id="loginPassword" class="form-control" placeholder="Your password" autocomplete="current-password" />
+            <button class="password-toggle" type="button" onclick="togglePwd('loginPassword', this)">👁</button>
+          </div>
+          <span class="field-error" id="errLoginPassword">Password must be at least 6 characters.</span>
+        </div>
+
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1.25rem;">
+          <label class="form-check" style="gap:0.4rem;">
+            <input type="checkbox" id="rememberMe" /> Remember me
+          </label>
+          <a href="#" style="font-size:0.82rem;color:var(--gold);">Forgot password?</a>
+        </div>
+
+        <button class="btn btn-primary btn-full btn-lg" type="button" onclick="validateLogin()">
+          Sign In
+        </button>
+
+        <p style="text-align:center;font-size:0.8rem;color:var(--text-muted);margin-top:1rem;">
+          Don't have an account? <a href="#" style="color:var(--gold);" onclick="switchTab('register')">Create one free</a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">Edu<span>Nest</span></div>
+          <p>Empowering learners worldwide with career-ready skills.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <a href="courses.html">All Courses</a>
+          <a href="#">Certificates</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="contact.html">Contact</a>
+          <a href="#">About</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 EduNest. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* ─── Mobile nav ─── */
+    document.getElementById('navToggle').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    /* ─── Tab switching ─── */
+    function switchTab(tab) {
+      document.getElementById('tabRegister').classList.toggle('active', tab === 'register');
+      document.getElementById('tabLogin').classList.toggle('active', tab === 'login');
+      document.getElementById('formRegister').classList.toggle('active', tab === 'register');
+      document.getElementById('formLogin').classList.toggle('active', tab === 'login');
+      // Clear toasts when switching
+      hideToast('regToast');
+      hideToast('loginToast');
+    }
+
+    /* ─── Password visibility toggle ─── */
+    function togglePwd(id, btn) {
+      const input = document.getElementById(id);
+      if (input.type === 'password') {
+        input.type = 'text';
+        btn.textContent = '🙈';
+      } else {
+        input.type = 'password';
+        btn.textContent = '👁';
+      }
+    }
+
+    /* ─── Password strength checker ─── */
+    function checkStrength(value) {
+      const fill = document.getElementById('strengthFill');
+      const text = document.getElementById('strengthText');
+      let score = 0;
+      if (value.length >= 8)  score++;
+      if (/[A-Z]/.test(value)) score++;
+      if (/[0-9]/.test(value)) score++;
+      if (/[^A-Za-z0-9]/.test(value)) score++;
+      const levels = [
+        { pct: '0%',   color: 'var(--border)',  label: 'Password strength' },
+        { pct: '25%',  color: 'var(--danger)',   label: '😟 Weak' },
+        { pct: '50%',  color: '#f0a04b',         label: '😐 Fair' },
+        { pct: '75%',  color: 'var(--gold)',      label: '😊 Good' },
+        { pct: '100%', color: 'var(--success)',   label: '💪 Strong' },
+      ];
+      const lvl = levels[score];
+      fill.style.width    = lvl.pct;
+      fill.style.background = lvl.color;
+      text.textContent    = lvl.label;
+      text.style.color    = lvl.color === 'var(--border)' ? 'var(--text-dim)' : lvl.color;
+    }
+
+    /* ─── Helpers ─── */
+    function setError(fieldId, errId, show) {
+      const field = document.getElementById(fieldId);
+      const err   = document.getElementById(errId);
+      if (!field || !err) return;
+      field.classList.toggle('error', show);
+      field.classList.toggle('success', !show && field.value.trim() !== '');
+      err.classList.toggle('show', show);
+    }
+
+    function showToast(id, type, msg) {
+      const t = document.getElementById(id);
+      t.className = 'toast ' + type;
+      t.textContent = msg;
+      t.style.display = 'flex';
+    }
+    function hideToast(id) {
+      const t = document.getElementById(id);
+      if (t) { t.style.display = 'none'; t.className = 'toast'; }
+    }
+
+    /* ─── REGISTER VALIDATION ─── */
+    function validateRegister() {
+      hideToast('regToast');
+      let valid = true;
+
+      const firstName = document.getElementById('regFirstName').value.trim();
+      if (!firstName || firstName.length < 2) {
+        setError('regFirstName', 'errFirstName', true); valid = false;
+      } else { setError('regFirstName', 'errFirstName', false); }
+
+      const lastName = document.getElementById('regLastName').value.trim();
+      if (!lastName || lastName.length < 2) {
+        setError('regLastName', 'errLastName', true); valid = false;
+      } else { setError('regLastName', 'errLastName', false); }
+
+      const email = document.getElementById('regEmail').value.trim();
+      const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRe.test(email)) {
+        setError('regEmail', 'errRegEmail', true); valid = false;
+      } else { setError('regEmail', 'errRegEmail', false); }
+
+      const phone = document.getElementById('regPhone').value.trim().replace(/\s+/g, '').replace(/^\+91/, '');
+      if (!/^\d{10}$/.test(phone)) {
+        setError('regPhone', 'errPhone', true); valid = false;
+      } else { setError('regPhone', 'errPhone', false); }
+
+      const password = document.getElementById('regPassword').value;
+      const pwdRe = /^(?=.*[0-9])(?=.*[^A-Za-z0-9]).{8,}$/;
+      if (!pwdRe.test(password)) {
+        setError('regPassword', 'errRegPassword', true); valid = false;
+      } else { setError('regPassword', 'errRegPassword', false); }
+
+      const confirm = document.getElementById('regConfirm').value;
+      if (confirm !== password || confirm === '') {
+        setError('regConfirm', 'errConfirm', true);
+        document.getElementById('okConfirm').classList.remove('show');
+        valid = false;
+      } else {
+        setError('regConfirm', 'errConfirm', false);
+        document.getElementById('okConfirm').classList.add('show');
+      }
+
+      const terms = document.getElementById('regTerms').checked;
+      const errTerms = document.getElementById('errTerms');
+      if (!terms) {
+        errTerms.style.display = 'block';
+        valid = false;
+      } else {
+        errTerms.style.display = 'none';
+      }
+
+      if (!valid) {
+        showToast('regToast', 'error', '⚠ Please fix the errors below before continuing.');
+        return;
+      }
+
+      /* Simulate successful submission */
+      const btn = document.querySelector('#formRegister .btn-primary');
+      btn.disabled = true;
+      btn.classList.add('btn-loading');
+      btn.textContent = 'Creating account';
+
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.classList.remove('btn-loading');
+        btn.textContent = 'Create My Account';
+        showToast('regToast', 'success',
+          `🎉 Welcome, ${firstName}! Your account has been created. Check your inbox for a verification email.`);
+        // Reset form
+        document.querySelectorAll('#formRegister .form-control').forEach(el => {
+          el.value = '';
+          el.className = 'form-control';
+        });
+        document.getElementById('regTerms').checked = false;
+        document.getElementById('strengthFill').style.width = '0%';
+        document.getElementById('strengthText').textContent = 'Password strength';
+        document.getElementById('okConfirm').classList.remove('show');
+      }, 1800);
+    }
+
+    /* ─── LOGIN VALIDATION ─── */
+    function validateLogin() {
+      hideToast('loginToast');
+      let valid = true;
+
+      const email = document.getElementById('loginEmail').value.trim();
+      const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRe.test(email)) {
+        setError('loginEmail', 'errLoginEmail', true); valid = false;
+      } else { setError('loginEmail', 'errLoginEmail', false); }
+
+      const password = document.getElementById('loginPassword').value;
+      if (password.length < 6) {
+        setError('loginPassword', 'errLoginPassword', true); valid = false;
+      } else { setError('loginPassword', 'errLoginPassword', false); }
+
+      if (!valid) {
+        showToast('loginToast', 'error', '⚠ Please correct the fields highlighted below.');
+        return;
+      }
+
+      const btn = document.querySelector('#formLogin .btn-primary');
+      btn.disabled = true;
+      btn.classList.add('btn-loading');
+      btn.textContent = 'Signing in';
+
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.classList.remove('btn-loading');
+        btn.textContent = 'Sign In';
+        // Simulate auth — accept any valid-format credentials for demo
+        showToast('loginToast', 'success', '✓ Signed in successfully! Redirecting to your dashboard…');
+        setTimeout(() => { window.location.href = 'index.html'; }, 2200);
+      }, 1500);
+    }
+
+    /* ─── Real-time confirm check ─── */
+    document.getElementById('regConfirm').addEventListener('input', function () {
+      const pwd = document.getElementById('regPassword').value;
+      if (this.value && this.value === pwd) {
+        document.getElementById('okConfirm').classList.add('show');
+        document.getElementById('errConfirm').classList.remove('show');
+        this.classList.remove('error');
+        this.classList.add('success');
+      } else if (this.value) {
+        document.getElementById('okConfirm').classList.remove('show');
+      }
+    });
+  </script>
+</body>
+</html>
